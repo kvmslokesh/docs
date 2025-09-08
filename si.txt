@@ -1,0 +1,16 @@
+"Hello, I’m Lokesh, a B.Tech CSE graduate from VVIT with a CGPA of 9.08. I’m from Vijayawada and I’m passionate about building user-friendly, responsive, and robust web applications. I’m proficient in React, Laravel, Tailwind CSS, and Bootstrap 5, and I also have experience working with APIs and ensuring secure connections."
+
+"Recently, I completed a 6-month internship at Vivenns Global as a Front-End Developer, where I worked extensively on React UIs, Laravel API integrations, secure route handling, and form validations. During the internship:"
+
+The first three months were focused on training, where I built small projects to strengthen my fundamentals.
+
+From the fourth month, I contributed to live projects by handling UI enhancements, animations, dynamic flows, and Bootstrap-based designs.
+
+In the fifth month, I built a campaign webpage from scratch using React + Tailwind CSS, and I handled responsive testing, cross-browser testing, and pixel-perfect designs — this was one of the most exciting parts for me.
+
+Currently, I’m working on adding captchas, form validations, and securing sensitive routes in Laravel.
+
+"Apart from my internship, I’ve been the team lead and front-end developer for my academic major project, an Alumni Portal, where I ensured on-time delivery and met design requirements. I’m also an active member of ACM and NSS student chapters and achieved an AIR of ~15K in GATE CS 2024."
+
+"I enjoy working in collaborative environments, contributing to dynamic teams, and continuously upskilling myself.
+Given my testing exposure, I’m also keen to explore opportunities in automation testing and ensuring product quality while continuing to grow as a developer
